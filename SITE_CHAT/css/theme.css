@@ -1,0 +1,99 @@
+body {
+    background-color: #0032f858;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #b8c0e358;
+    background-color: white;
+    padding: 20px;
+    text-align: left;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  box-shadow: 5px 5px 15px 5px rgba(0, 0, 0, 0.5);
+}
+
+header .logo {
+    display: flex;
+    align-items: center;
+    color:#000;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ff6600;
+}
+
+main {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.titre {
+    background-image: url("../image/logo-miaou-monde.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 400px;
+    padding: 100px 0;
+}
+
+.titre::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("image/ptilogo.png") no-repeat center / 80px;
+    opacity: 0.3;
+    z-index: -1;
+}
+
+.cartes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.carte {
+    background-color: white;
+    border: 2px solid #000;
+    border-radius: 15px;
+    padding: 20px;
+    width: 220px;
+    text-align: center;
+}
+
+.bouton {
+    display: inline-block;
+    background-color: #b5f0bd;
+    color: #000;
+    border: 2px solid #000;
+    border-radius: 8px;
+    padding: 8px 16px;
+    text-decoration: none;
+}
+
+.bouton:hover {
+    background-color: #ff6600;
+}
