@@ -1,0 +1,51 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 30px;
+}
+
+.boutons {
+    display: flex;
+    gap: 20px;
+}
+
+.btn {
+    padding: 12px 24px;
+    border: 2px solid transparent;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 16px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.btn-plein {
+    background-color: #6106aa;
+    color: #ffffff;
+}
+
+.btn-contour {
+    background-color: transparent;
+    color: #2563eb;
+    border-color: #2563eb;
+}
+
+.btn-arrondi {
+    background-color: #16a34a;
+    color: #ffffff;
+    border-radius: 999px;
+}
+
+.btn-fonce {
+    background-color: #111827;
+    color: #ffffff;
+}
+
+.btn:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+}
+
+.btn:last-child::after {
+    content: " →";
+}
