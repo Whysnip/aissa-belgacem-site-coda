@@ -56,6 +56,9 @@ header.top {
     align-items: center;
     justify-content: space-between;
     margin-bottom: 20px;
+    padding: 0 40px;
+    background: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
 }
 
 .brand {
@@ -64,14 +67,6 @@ header.top {
     gap: 10px;
     text-decoration: none;
     font-weight: bold;
-}
-
-nav ul {
-    display: flex;
-    gap: 20px;
-    list-style: none;
-    margin: 0;
-    padding: 0;
 }
 
 /* ---------- Images (taille de départ) ---------- */
@@ -85,6 +80,16 @@ nav ul {
     width: 400px;
     max-width: 100%;
     height: auto;
+}
+
+body.abyssin .hero, body.bengal .hero, body.europeen .hero, body.siamois .hero,
+body.mainecoon .hero, body.sphynx .hero, body.ragdoll .hero {
+    margin-bottom: 24px;
+}
+
+body.abyssin .hero>img, body.bengal .hero>img, body.europeen .hero>img, body.siamois .hero>img,
+body.mainecoon .hero>img, body.sphynx .hero>img, body.ragdoll .hero>img {
+    border-radius: 30px;
 }
 
 /* ---------- Cartes (accueil + races) ---------- */
@@ -111,35 +116,23 @@ nav ul {
     height: auto;
 }
 
-.tag {
-    display: block;
+.accueil-main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 65vh;
+}
+
+.accueil-main img {
+    width: 600px;
+    max-width: 90%;
+    height: auto;
 }
 
 /* ---------- Pages de races ---------- */
 .facts,
 .cols {
     margin-bottom: 10px;
-}
-
-.bengal-layout {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
-    align-items: center;
-    gap: 30px;
-}
-
-.bengal-image img {
-    display: block;
-    width: 100%;
-    height: auto;
-}
-
-.bengal-cards .card {
-    margin-bottom: 20px;
-}
-
-.bengal-details {
-    margin-top: 30px;
 }
 
 .fact,
@@ -158,6 +151,20 @@ nav ul {
     margin-top: 30px;
 }
 
+.nav-bas .suivant {
+    display: inline-block;
+    padding: 10px 16px;
+    border-radius: 6px;
+    background: #6c7bff;
+    color: #fff;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-bas .suivant:hover {
+    background: #5262e8;
+}
+
 .video {
     max-width: 560px;
 }
@@ -168,24 +175,24 @@ nav ul {
     border: 0;
 }
 
+footer.pied,
+.bouton {
+    display: inline-block;
+    color: #000;
+    border: 2px solid #000;
+    border-radius: 8px;
+    padding: 8px 16px;
+    text-decoration: none;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
 footer.pied {
     margin-top: 30px;
+    background-color: #fff;
 }
 
-@media (max-width: 700px) {
-    .bengal-layout {
-        grid-template-columns: 1fr;
-    }
-}
-
-header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    /* logo à gauche, menu à droite */
-    padding: 0 40px;
-    background: white;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+.bouton {
+    background-color: #b5f0bd;
 }
 
 nav ul {
@@ -215,18 +222,46 @@ html {
 .wrap {
     padding: 30px;
     background-color: white;
+    color: #000;
     border-radius: 30px;
 }
 
-.bouton {
-    display: inline-block;
-    background-color: #b5f0bd;
-    color: #000;
-    border: 2px solid #000;
-    border-radius: 8px;
-    padding: 8px 16px;
-    text-decoration: none;
-    transition: background-color 0.3s, transform 0.3s;
+.contact-main {
+    max-width: 650px;
+    text-align: center;
+}
+
+.contact-form {
+    display: grid;
+    gap: 10px;
+}
+
+.contact-form label {
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #777;
+    border-radius: 6px;
+    font: inherit;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    justify-self: start;
+    font: inherit;
+    cursor: pointer;
+}
+
+.contact-form #contact-status {
+    margin: 0;
 }
 
 .bouton:hover {
