@@ -82,13 +82,23 @@ header.top {
     height: auto;
 }
 
-body.abyssin .hero, body.bengal .hero, body.europeen .hero, body.siamois .hero,
-body.mainecoon .hero, body.sphynx .hero, body.ragdoll .hero {
+body.abyssin .hero,
+body.bengal .hero,
+body.europeen .hero,
+body.siamois .hero,
+body.mainecoon .hero,
+body.sphynx .hero,
+body.ragdoll .hero {
     margin-bottom: 24px;
 }
 
-body.abyssin .hero>img, body.bengal .hero>img, body.europeen .hero>img, body.siamois .hero>img,
-body.mainecoon .hero>img, body.sphynx .hero>img, body.ragdoll .hero>img {
+body.abyssin .hero>img,
+body.bengal .hero>img,
+body.europeen .hero>img,
+body.siamois .hero>img,
+body.mainecoon .hero>img,
+body.sphynx .hero>img,
+body.ragdoll .hero>img {
     border-radius: 30px;
 }
 
