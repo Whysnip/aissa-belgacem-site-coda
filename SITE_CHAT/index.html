@@ -1,15 +1,10 @@
 <!DOCTYPE html>
 <html lang="fr">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MIAOU MONDE</title>
     <link rel="stylesheet" href="css/theme.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
-    <script src="js/diaporama.js" defer></script>
 </head>
 
 <body class="accueil">
@@ -24,19 +19,21 @@
                 <li><a class="on" href="index.html">Accueil</a></li>
                 <li><a href="races.html">Les races</a></li>
                 <li><a href="contact.html">Contacts</a></li>
+                <li><button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false">Mode sombre</button></li>
             </ul>
         </nav>
     </header>
 
     <main class="accueil-main">
-        <img src="image/logo-miaou-monde.svg" alt="MIAOU MONDE, toutes les races de chats">
+        <h1>Qui somme-nous ?<br><br> Nous somme un site qui propose une découverte de races de chat différentes pour enrichir votre culture féline ! </h1>
         <div class="accueil-diaporama" role="region" aria-label="Photos de chats">
             <div class="accueil-diaporama-piste">
                 <img src="image/chat-siamois-img.jpg" alt="Chat siamois">
                 <img src="image/chat-abyssin-img.jpg" alt="Chat abyssin">
                 <img src="image/chat-bombay-img.jpg" alt="Chat bombay">
-                <img src="image/chat-du-bengal-img.jpg" alt="Chat Bengal">
             </div>
+            <button class="diaporama-fleche diaporama-precedent" type="button" aria-label="Photo précédente">&#10094;</button>
+            <button class="diaporama-fleche diaporama-suivant" type="button" aria-label="Photo suivante">&#10095;</button>
         </div>
     </main>
 
@@ -45,6 +42,8 @@
         <span>Toutes les races de chats</span>
     </footer>
 
+    <script src="js/diaporama.js"></script>
+    <script src="js/theme.js"></script>
 </body>
 
 </html>

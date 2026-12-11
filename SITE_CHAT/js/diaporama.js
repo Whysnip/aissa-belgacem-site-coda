@@ -1,8 +1,13 @@
 const pisteDiaporama = document.querySelector(".accueil-diaporama-piste");
 const photosDiaporama = pisteDiaporama.querySelectorAll("img");
+const boutonPrecedent = document.querySelector(".diaporama-precedent");
+const boutonSuivant = document.querySelector(".diaporama-suivant");
 let photoActuelle = 0;
 
-window.setInterval(() => {
-    photoActuelle = (photoActuelle + 1) % photosDiaporama.length;
+function afficherPhoto(index) {
+    photoActuelle = (index + photosDiaporama.length) % photosDiaporama.length;
     pisteDiaporama.style.transform = `translateX(-${photoActuelle * 100}%)`;
-}, 2000);
+}
+
+boutonPrecedent.addEventListener("click", () => afficherPhoto(photoActuelle - 1));
+boutonSuivant.addEventListener("click", () => afficherPhoto(photoActuelle + 1));
